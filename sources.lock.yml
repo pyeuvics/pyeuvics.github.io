@@ -2,11 +2,11 @@ schema_version: 1
 sources:
   euvics:
     repository: https://github.com/pyeuvics/euvics
-    commit: e5850e939417fe39eac5b8a4ad65c568b7aa61fd
+    commit: fcc4df449a46c0323ac5d9e81d552522f7894145
     lock_status: locked
     publication_manifest: publication/public-content-v1.json
   pyeuvics:
     repository: https://github.com/pyeuvics/pyEUVICS
-    commit: 3a353746124b7ae7941b6508321d7500099ea955
+    commit: 7d79a2d698f8a79666df142ee01511021e6d41d6
     lock_status: locked
     publication_manifest: publication/public-content-v1.json
